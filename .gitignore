@@ -1,0 +1,12 @@
+# Personal coursework documents and bundles
+*.docx
+*.zip
+
+# Generated pairwise CSV output
+week7-pseudorandom-lab/*_pairs.csv
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
